@@ -1,10 +1,10 @@
-# 📚 AI-ML Training & Learning
+# 📚 AI-ML Training & Learning 
 
 This repository contains my learning and practice notebooks from **IBM Machine Learning Training**, covering **Data Preprocessing, Missing Value Handling, Outlier Detection, Supervised Learning, and Unsupervised Learning**.
 
 ---
 
-## 🧹 Data Preprocessing
+## 🧹  Data Preprocessing
 
 ### 1. Feature Scaling
 
@@ -20,7 +20,7 @@ This repository contains my learning and practice notebooks from **IBM Machine L
   Converts ordered categorical variables into numerical values while preserving their order.
 
 * **[One-Hot Encoding](one_hot_encoding.ipynb)**
-  Converts categorical variables into separate binary columns.
+  Converts categorical variables into separate binary columnss.
 
 ### 3. Column Transformer
 
